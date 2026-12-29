@@ -24,5 +24,3 @@ Check out my work and feel free to reach out!
 [![Portfolio](https://img.shields.io/badge/Portfolio-30363D?style=flat-square)](https://timeaszabo1217.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-30363D?style=flat-square)](https://www.linkedin.com/in/timeaszabo1217)
 [![Email](https://img.shields.io/badge/Email-30363D?style=flat-square)](mailto:timeaszabo1217@gmail.com)
-
-[Portfolio](https://timeaszabo1217.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/timeaszabo1217) · [Email](mailto:timeaszabo1217@gmail.com)
