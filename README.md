@@ -1,4 +1,4 @@
-<img width="1047" height="395" alt="github-cover-image" src="https://github.com/user-attachments/assets/b292d02c-bd10-4791-9675-12cfa23a312f" />
+<img width="1051" height="395" alt="github-cover-image" src="https://github.com/user-attachments/assets/188549e3-f956-4281-81c0-68195e7c7d69" />
 
 #### Design
 
