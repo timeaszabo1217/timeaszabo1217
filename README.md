@@ -1,4 +1,4 @@
-### Hello! ✨
+### Hello!
 
 I'm Timi, a creative, precise and dev-minded Product Designer from Szeged, Hungary.
 I design accessible, user-centered experiences and bring them to life in code.
